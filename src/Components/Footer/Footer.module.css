@@ -1,0 +1,16 @@
+.cont  {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+}
+.cont p {
+    font-size: 25px;
+}
+
+.cont .social {
+    font-size: 25px;
+}
+.cont .social i {
+    margin-left: 15px;
+}

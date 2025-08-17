@@ -1,0 +1,43 @@
+.nav {
+    position: fixed;
+    top: 15px;
+    left: 0;
+    right: 0;
+    z-index: 999;
+    width: 80%;
+    margin: auto;
+    border-radius: 15px;
+    background: rgb(0, 0, 0, 0.5);
+    border: 1px solid #eee;
+}
+
+.nav .logo {
+    font-size: 32px;
+    font-weight: bold;
+    color: white;
+}
+
+.nav ul li .link {
+    color: white;
+}
+.nav .logo:hover {
+    color: #D63847;
+}
+
+.ul li .navLink{
+    color: white;
+}
+
+
+@media (max-width: 800px) {
+  .nav {
+    background-color: rgb(255, 255, 255, 0.8);
+  }
+  .nav .logo {
+    color: black;
+  }
+  .nav ul li .link {
+    color: black;
+  }
+}
+
