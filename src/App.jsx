@@ -2,7 +2,7 @@ import './App.css'
 import 'bootstrap/dist/css/bootstrap.min.css'
 import "bootstrap/dist/js/bootstrap.bundle.min.js";
 import '@fortawesome/fontawesome-free/css/all.min.css'
-import { createBrowserRouter, RouterProvider } from "react-router-dom";
+import { createHashRouter, RouterProvider } from "react-router-dom";
 import About from './Components/About/About'
 import Category from './Components/Categories/Category'
 import Contact from './Components/Contact/Contact'
@@ -11,7 +11,7 @@ import Layout from './Components/Layout/Layout';
 import NotFound from './Components/NotFound/NotFound';
 
 function App() {
-  let router = createBrowserRouter([
+  let router = createHashRouter([
     {
       path: "/",
       element: <Layout />,
@@ -23,6 +23,7 @@ function App() {
         { path: "*", element: <NotFound /> },
       ],
     },
+    { path: "*", element: <NotFound /> },
   ]);
   return (
     <>
